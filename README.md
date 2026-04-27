@@ -64,5 +64,5 @@ We recommend the ibm_cplex solver as COSMOS uses *fastFVA* for efficiency.
 ## How to Use  
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/COSMOS.git
+   git clone https://github.com/RamanLab/COSMOS.git
 
