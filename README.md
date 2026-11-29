@@ -1,5 +1,7 @@
 # COSMOS - COmmunity and Single Microbe Optimization System
 
+[![Paper](https://img.shields.io/badge/npj_Systems_Biology_and_Applications-10.1038%2Fs41540--025--00534--w-2ea44f)](https://doi.org/10.1038/s41540-025-00534-w) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/cosmos/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 COSMOS provides a computational framework for comparing **monocultures** and **co-cultures** in identical environments to identify the optimal microbial system. The analysis spans diverse environments, exploring factors such as **medium composition**, **community interactions**, and **carbon sources**.
 
 ---
@@ -66,3 +68,29 @@ We recommend the ibm_cplex solver as COSMOS uses *fastFVA* for efficiency.
    ```bash
    git clone https://github.com/RamanLab/COSMOS.git
 
+## Citation
+
+If you use COSMOS in your work, please cite:
+
+> Lavanya Raajaraam, Karthik Raman (2025). COSMOS: COmmunity and Single Microbe Optimisation System. *npj Systems Biology and Applications* **11**:51. [doi:10.1038/s41540-025-00534-w](https://doi.org/10.1038/s41540-025-00534-w)
+
+```bibtex
+@article{Raajaraam2025COSMOS,
+  author  = {Lavanya Raajaraam and Karthik Raman},
+  title   = {COSMOS: COmmunity and Single Microbe Optimisation System},
+  journal = {npj Systems Biology and Applications},
+  year    = {2025},
+  volume  = {11},
+  pages   = {51},
+  doi     = {10.1038/s41540-025-00534-w}
+}
+```
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/cosmos](https://ramanlab.github.io/software/cosmos/): an overview, how others have used it, and related publications
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
+
+## License
+
+Released under the [MIT License](LICENSE).
