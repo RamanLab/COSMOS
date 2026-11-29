@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "COSMOS"
+type: software
+abstract: "Simulate monocultures and two-species co-cultures side by side in the same environment to find the best microbial system for making a given product."
+authors:
+  - given-names: "Lavanya"
+    family-names: "Raajaraam"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/COSMOS"
+url: "https://ramanlab.github.io/software/cosmos/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "COSMOS: COmmunity and Single Microbe Optimisation System"
+  authors:
+    - given-names: "Lavanya"
+      family-names: "Raajaraam"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "npj Systems Biology and Applications"
+  year: 2025
+  volume: "11"
+  start: "51"
+  doi: "10.1038/s41540-025-00534-w"
+
